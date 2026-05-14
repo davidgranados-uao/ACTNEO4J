@@ -1,0 +1,60 @@
+alojamiento_id,ciudad_id,zona
+1,1,Granada
+1,2,Chapinero
+1,3,El Poblado
+1,4,Bocagrande
+2,1,San Antonio
+2,3,Laureles
+2,4,Getsemani
+2,5,Rodadero
+3,3,Santa Elena
+3,5,Minca
+3,8,Salento
+3,14,Reserva
+4,4,Bocagrande
+4,5,Rodadero
+4,13,Spratt Bight
+4,10,Riomar
+5,4,Centro
+5,12,Centro Historico
+5,15,Centro
+6,1,Granada
+6,3,Poblado
+6,2,Chapinero
+6,13,Centro
+7,2,Usaquen
+7,3,Poblado
+7,4,Bocagrande
+7,10,Alto Prado
+8,2,Zona T
+8,1,Ciudad Jardin
+8,6,Circunvalar
+8,11,Cabecera
+9,4,Centro
+9,9,Centro
+9,12,Plaza Mayor
+9,15,Centro
+10,3,Santa Elena
+10,7,Cable
+10,8,Filandia
+10,12,Vereda
+11,1,Norte
+11,2,Centro Internacional
+11,6,Centro
+11,10,Riomar
+12,5,Centro
+12,6,Terminal
+12,8,Norte
+12,14,Tabatinga
+13,4,Zona Playa
+13,5,Pozos Colorados
+13,10,Puerto Colombia
+13,13,San Luis
+14,1,Versalles
+14,2,Centro
+14,7,Palogrande
+14,11,Cabecera
+15,6,Zona Cafetera
+15,7,Vereda
+15,8,Montenegro
+15,9,Rural

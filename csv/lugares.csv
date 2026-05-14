@@ -1,0 +1,16 @@
+id,nombre,tipo,calificacion_avg,popularidad_actual
+1,Museo La Tertulia,Museo,4.7,95
+2,Zoologico de Cali,Parque,4.6,92
+3,San Antonio Colonial,Barrio historico,4.5,88
+4,Parque Arvi,Parque,4.8,91
+5,Museo de Antioquia,Museo,4.6,86
+6,Comuna 13 Graffiti Tour,Tour cultural,4.9,97
+7,Museo del Oro,Museo,4.8,98
+8,Monserrate,Mirador,4.7,99
+9,Plaza de Bolivar,Sitio historico,4.4,84
+10,Ciudad Amurallada,Centro historico,4.9,100
+11,Castillo San Felipe,Sitio historico,4.8,96
+12,Playa Blanca,Playa,4.3,90
+13,Parque Tayrona,Parque natural,4.9,98
+14,Quinta de San Pedro Alejandrino,Museo,4.5,78
+15,Catedral de Sal de Zipaquira,Sitio historico,4.8,93

@@ -1,0 +1,16 @@
+id,nombre,nacionalidad,presupuesto_lvl,intereses,nivel_experto
+1,María de las Nieves,Colombiana,3,#Arte|#Gourmet|#Historia,88
+2,Camila Lopez,Colombiana,2,#Aventura|#Naturaleza|#Fotografia,71
+3,Juan del Potro,Argentina,4,#Deporte|#Relax|#Lujo,65
+4,Camilo Perez,Colombiana,2,#Musica|#VidaNocturna|#Gourmet,76
+5,Sofia Martinez,Chilena,3,#Cultura|#Historia|#Arte,82
+6,Andres Rojas,Colombiana,1,#Familia|#Naturaleza|#Relax,54
+7,Valentina Torres,Mexicana,3,#Gourmet|#Cultura|#Musica,79
+8,Diego Ramirez,Peruana,2,#Aventura|#Deporte|#Naturaleza,69
+9,Laura Gomez,Española,4,#Lujo|#Relax|#Gourmet,91
+10,Mateo Castillo,Colombiana,2,#Tecnologia|#Arte|#Fotografia,73
+11,Isabella Vargas,Ecuatoriana,3,#Historia|#Cultura|#Familia,67
+12,Sebastian Moreno,Colombiana,1,#Mascotas|#Naturaleza|#Relax,58
+13,Daniela Ruiz,Uruguaya,3,#Musica|#VidaNocturna|#Arte,84
+14,Nicolas Herrera,Colombiana,2,#Deporte|#Aventura|#Fotografia,62
+15,Paula Salazar,Brasilera,4,#Lujo|#Gourmet|#Relax,87

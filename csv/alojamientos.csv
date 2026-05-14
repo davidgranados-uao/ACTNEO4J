@@ -1,0 +1,16 @@
+id,nombre,estrellas,precio_noche,tipo,pet_friendly
+1,Hotel Andino,Hotel,4,210000,true
+2,Hostal Viajero,Hostal,3,75000,false
+3,EcoLodge Verde,EcoLodge,4,260000,true
+4,Hotel Caribe Azul,Hotel,5,480000,true
+5,Boutique Centro Historico,Boutique,4,330000,false
+6,Selina Urbano,Hostal,3,120000,true
+7,Marriott Express,Hotel,4,390000,false
+8,Ibis Turismo,Hotel,3,190000,true
+9,Casa Colonial,Casa hotel,4,240000,false
+10,Glamping Montaña,Glamping,4,310000,true
+11,Hotel Plaza Real,Hotel,4,280000,false
+12,Hostal Backpackers,Hostal,2,60000,false
+13,Resort Playa Dorada,Resort,5,650000,true
+14,ApartaSuite Central,Apartahotel,3,160000,true
+15,Finca Cafetera,Finca hotel,4,220000,true

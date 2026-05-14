@@ -1,0 +1,16 @@
+id,nombre,fecha_inicio,fecha_fin,tipo,tematica,sold_out
+1,Festival Petronio Alvarez,2026-08-12,2026-08-17,Festival,Musica,false
+2,Feria de Cali,2026-12-25,2026-12-30,Feria,Musica,false
+3,ExpoGourmet Cali,2026-07-05,2026-07-07,Feria,Gourmet,false
+4,Festival de las Flores,2026-08-01,2026-08-10,Festival,Cultura,false
+5,Maraton Medellin,2026-09-06,2026-09-06,Deportivo,Deporte,false
+6,ArtBo Bogota,2026-09-26,2026-09-29,Feria,Arte,false
+7,Festival Iberoamericano de Teatro,2026-04-01,2026-04-12,Festival,Arte,false
+8,Hay Festival Cartagena,2026-01-29,2026-02-01,Festival,Cultura,false
+9,Festival del Mar,2026-07-20,2026-07-24,Festival,Relax,false
+10,Reto Tayrona Trail,2026-10-11,2026-10-11,Deportivo,Aventura,false
+11,Feria Cafetera,2026-06-15,2026-06-18,Feria,Gourmet,false
+12,Festival Internacional de la Imagen,2026-05-10,2026-05-14,Festival,Tecnologia,false
+13,Carnaval de Barranquilla,2026-02-14,2026-02-17,Festival,VidaNocturna,false
+14,Encuentro de Saberes Amazonicos,2026-11-05,2026-11-08,Encuentro,Naturaleza,false
+15,Carnaval de Negros y Blancos,2026-01-02,2026-01-07,Festival,Cultura,true
